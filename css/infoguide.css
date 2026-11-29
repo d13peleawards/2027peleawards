@@ -640,7 +640,7 @@ body {
   color: var(--white); }
 
 .dots {
-  border: 2px dashed var(--yellow); }
+  border: 10px dashed var(--yellow); }
 
 .yellow {
   background-image: url("../img/bg-01.jpg"); }
