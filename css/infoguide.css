@@ -875,7 +875,8 @@ h3.text-centered {
   max-width: 100%;
   margin: 0 auto;
   display: block;
-  background-color: #000; }
+  background-color: #000; 
+}
 
 .shakahand {
   /* opacity: 0; */
@@ -927,3 +928,13 @@ h3.text-centered {
 strong {
   font-weight: 900;
 }
+
+ul li,
+ol li {
+  max-width: 40em; }
+
+li,
+ul li {
+  font-size: 1em;
+  font-weight: 300;
+  font-style: normal; }
