@@ -25,7 +25,7 @@ TABLE OF CONTENTS
 */
 /* BASE TEXT COLORS */
 body {
-  color: white; }
+  color: var(--white); }
 
 h1,
 h2,
