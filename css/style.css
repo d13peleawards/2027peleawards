@@ -659,7 +659,7 @@ section#college {
   place-content: center; }
 
 .hero a {
-  color: var(--white);
+  /* color: var(--white); */
 font-family: "lores-9-narrow", verdana, sans-serif;
   font-style: normal;
   font-weight: 300; }
@@ -685,6 +685,12 @@ p {
 td {
   max-width: 35em; }
 
+.font-btn {
+  font-family: "lores-9-narrow", verdana, sans-serif;
+  font-style: normal;
+  font-weight: 300;
+  color: var(--black);
+}
 .category {
   max-width: 1400px;
   margin: 0 auto;
@@ -1012,6 +1018,13 @@ summary {
     }
 }
 
+#judges img {
+  /* border: 3px dashed var(--green); */
+}
+
+#judges h3 {
+    padding-top: 1em;
+}
 #judges h4, #judges h5, #adpeople h4, #adpeople h5 {
     font-family: var(--bs-body-font);
     font-weight: 300;
