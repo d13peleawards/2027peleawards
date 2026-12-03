@@ -851,7 +851,11 @@ section.judges h4 {
 }
 
 section.judges p {
-  color: #ffffff; }
+  color: var(--white); }
+
+.yellow {
+  color: var(--yellow);
+}
 
 h1.text-centered, h3.text-centered, h4.text-centered {
   text-align: center; }
@@ -1485,4 +1489,10 @@ footer {
 
 strong {
   font-weight: 900;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
