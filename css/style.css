@@ -700,6 +700,12 @@ td {
   overflow: hidden;
   align-items: flex-start; }
 
+.category h4 {
+  font-family: "lores-9-narrow", verdana, sans-serif;
+font-style: normal;
+  font-weight: 300;
+  padding-top: 1em; }
+
 .category p {
   color: white; }
 
@@ -731,10 +737,14 @@ tbody {
   vertical-align: top; }
 
 table {
-  margin: 1em; }
+  margin: 1em; 
+font-style: normal;
+  font-weight: 300; 
+font-size: 1.1em;
+}
 
 #aaa p {
-  font-size: 1em;
+  font-size: 1.2em;
   font-weight: 300;
   font-style: normal; }
 
@@ -1342,6 +1352,7 @@ footer {
 #events h5{
     font-size: .8em;
 }
+
 
 
 .pele-accordion {
